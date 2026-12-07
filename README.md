@@ -1,4 +1,4 @@
-# diskatlas
+# Disk Atlas: Linux disk usage analyzer
 
 [![License](https://img.shields.io/github/license/mikeholp87/disk-atlas)](https://github.com/mikeholp87/disk-atlas/blob/main/LICENSE)
 
