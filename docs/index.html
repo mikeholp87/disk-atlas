@@ -52,7 +52,7 @@
       "https://www.ai-automation-station.com/"
     ]
   },
-  "dateModified": "2026-11-23"
+  "dateModified": "2026-12-08"
 }
     </script>
     <style>
@@ -682,6 +682,7 @@
         >
         <nav class="nav" aria-label="Main navigation">
           <a class="hide-sm" href="#features">Features</a>
+          <a class="hide-sm" href="#compare">Compare</a>
           <a class="hide-sm" href="#screenshots">Screenshots</a>
           <a href="#install">Install</a>
           <a class="hide-sm" href="#faq">FAQ</a>
@@ -814,9 +815,11 @@
 
         <section id="compare" class="platforms" aria-labelledby="compare-title">
           <div class="section-head">
-            <h2 id="compare-title">How does Disk Atlas compare with other Linux disk usage analyzers?</h2>
-            <p>Disk Atlas is an early build, so it fits people who want to try a new analyzer, not those who need a packaged tool today.</p>
+            <h2 id="compare-title">Linux disk usage analyzer with sunburst and treemap</h2>
+            <p>If you are searching for a Linux disk usage analyzer, Disk Atlas is a free Rust GUI that scans read-only, then shows the same scan as a sunburst, a treemap, a directory list, or a largest-files ranking.</p>
           </div>
+          <p>Compared with GNOME Disk Usage Analyzer (Baobab), Disk Atlas keeps the scan read-only by design: it never deletes or moves files, and cleanup actions are not built yet. Use Baobab when you want a packaged GNOME app that is already installed. Use Disk Atlas when you want an early-build Rust analyzer with sunburst, treemap and largest-files views in one window, or when you prefer to run from source.</p>
+          <p>Pick the view that matches the question. Use the sunburst to see how folders nest inside each other. Use the treemap for the immediate children of the folder you have open. Use Largest Files when you need the biggest individual files across the whole scan, with a filename search and a minimum size filter.</p>
           <div class="table-wrap">
             <table>
               <thead>
@@ -942,6 +945,14 @@ sudo apt install ./target/deb/diskatlas_*.deb</code></pre>
           <div class="section-head">
             <h2 id="faq-title">Questions</h2>
           </div>
+          <details>
+            <summary>Is Disk Atlas a Linux disk usage analyzer?</summary>
+            <p>Yes. Disk Atlas is a free, open source Linux disk usage analyzer with sunburst and treemap charts, a directory list and a largest-files view. Scans are read-only: it does not delete or move files.</p>
+          </details>
+          <details>
+            <summary>How is Disk Atlas different from GNOME Disk Usage Analyzer (Baobab)?</summary>
+            <p>Baobab is the packaged GNOME analyzer many desktops already ship. Disk Atlas is an early Rust build you run from source, with sunburst, treemap and largest-files views in one read-only scan and no cleanup actions yet.</p>
+          </details>
           <details>
             <summary>Can Disk Atlas delete files?</summary>
             <p>No. It only reads metadata. Cleanup actions are not built, so use your file manager once you know what to remove.</p>
